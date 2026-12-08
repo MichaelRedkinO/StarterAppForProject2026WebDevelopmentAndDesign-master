@@ -1,84 +1,62 @@
 [
   {
     "id": "1",
-    "name": "Morning Blend Coffee",
-    "category": "Coffee",
-    "description": "Smooth medium roast with notes of chocolate and caramel. 250g whole beans.",
-    "price": 12.5,
-    "image": "/images/products/product-1.svg",
-    "alt": "Placeholder image for Morning Blend Coffee"
+    "name": "City View Single",
+    "category": "Standard",
+    "guests": 1,
+    "description": "A quiet room high above the city, with a comfortable bed facing a wide window. Ideal for solo travellers.",
+    "price": 89,
+    "image": "/images/rooms/room-1.jpg",
+    "alt": "Bed facing a large window with a view of a city skyline and mountain at sunset"
   },
   {
     "id": "2",
-    "name": "Dark Roast Espresso",
-    "category": "Coffee",
-    "description": "Bold and rich, roasted for espresso machines and moka pots. 250g whole beans.",
-    "price": 13.95,
-    "image": "/images/products/product-2.svg",
-    "alt": "Placeholder image for Dark Roast Espresso"
+    "name": "Mountain View Double",
+    "category": "Standard",
+    "guests": 2,
+    "description": "A bright, calm room with a king-size bed and three windows looking out over the mountains.",
+    "price": 119,
+    "image": "/images/rooms/room-2.jpg",
+    "alt": "Bright bedroom with three windows looking out on snow-covered mountains and a frozen lake"
   },
   {
     "id": "3",
-    "name": "Decaf Colombian",
-    "category": "Coffee",
-    "description": "All the flavour, none of the caffeine. Swiss water processed. 250g ground.",
-    "price": 11.0,
-    "image": "/images/products/product-3.svg",
-    "alt": "Placeholder image for Decaf Colombian"
+    "name": "Attic Twin",
+    "category": "Standard",
+    "guests": 2,
+    "description": "A cosy room under the roof with two single beds and a writing desk. Perfect for friends travelling together.",
+    "price": 109,
+    "image": "/images/rooms/room-3.jpg",
+    "alt": "Attic room with two single iron beds and a wooden writing desk under a small window"
   },
   {
     "id": "4",
-    "name": "Ethiopian Single Origin",
-    "category": "Coffee",
-    "description": "Light roast with bright citrus and floral notes. 250g whole beans.",
-    "price": 15.5,
-    "image": "/images/products/product-4.svg",
-    "alt": "Placeholder image for Ethiopian Single Origin"
+    "name": "Sea View Room",
+    "category": "Superior",
+    "guests": 2,
+    "description": "Wake up to the sound of the waves. A large window frames the palm trees and the ocean.",
+    "price": 169,
+    "image": "/images/rooms/room-4.jpg",
+    "alt": "Bedroom window looking out over palm trees and the ocean at sunrise"
   },
   {
     "id": "5",
-    "name": "Ceramic Pour-Over",
-    "category": "Brewing",
-    "description": "Hand-glazed dripper that brews one perfect cup at a time.",
-    "price": 24.0,
-    "image": "/images/products/product-5.svg",
-    "alt": "Placeholder image for Ceramic Pour-Over"
+    "name": "Garden Family Room",
+    "category": "Family",
+    "guests": 4,
+    "description": "Two large beds and glass doors that open straight onto the garden. Plenty of space for the whole family.",
+    "price": 179,
+    "image": "/images/rooms/room-5.jpg",
+    "alt": "Bright room with two beds and tall glass doors opening onto a green garden"
   },
   {
     "id": "6",
-    "name": "Glass Cafetière",
-    "category": "Brewing",
-    "description": "Classic 8-cup French press with a stainless steel filter.",
-    "price": 29.99,
-    "image": "/images/products/product-6.svg",
-    "alt": "Placeholder image for Glass Cafetière"
-  },
-  {
-    "id": "7",
-    "name": "Hand Coffee Grinder",
-    "category": "Brewing",
-    "description": "Adjustable ceramic burrs for anything from espresso to cold brew.",
-    "price": 39.0,
-    "image": "/images/products/product-7.svg",
-    "alt": "Placeholder image for Hand Coffee Grinder"
-  },
-  {
-    "id": "8",
-    "name": "Gooseneck Kettle",
-    "category": "Brewing",
-    "description": "1 litre stovetop kettle with a slim spout for precise pouring.",
-    "price": 34.5,
-    "image": "/images/products/product-8.svg",
-    "alt": "Placeholder image for Gooseneck Kettle"
-  },
-  {
-    "id": "9",
-    "name": "Travel Mug",
-    "category": "Accessories",
-    "description": "Double-walled, leak-proof and keeps coffee hot for 6 hours.",
-    "price": 18.5,
-    "image": "/images/products/product-9.svg",
-    "alt": "Placeholder image for Travel Mug"
+    "name": "Lalaplalaland Suite",
+    "category": "Suite",
+    "guests": 2,
+    "description": "Our finest room: an open-plan suite with a wooden platform bed, a lounge with sofas, a glass rain shower and floor-to-ceiling windows.",
+    "price": 249,
+    "image": "/images/rooms/room-6.jpg",
+    "alt": "Open-plan suite with a wooden platform bed, lounge sofas, a glass shower and desert views"
   }
-
 ]
