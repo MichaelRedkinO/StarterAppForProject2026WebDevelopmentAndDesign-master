@@ -9,6 +9,9 @@
   --color-text: #2B2B2B;
   --color-muted: #5C6B7A;
 
+  --color-accent-light: #E2C48D;   /* lighter brass for hover */
+  --color-overlay: rgba(30, 58, 95, 0.8);  /* navy, 80% see-through: text box on photos */
+
   --font-heading: Georgia, "Times New Roman", serif;
   --font-body: system-ui, "Segoe UI", Roboto, sans-serif;
 
