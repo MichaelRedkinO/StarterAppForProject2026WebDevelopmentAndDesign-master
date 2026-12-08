@@ -1,4 +1,65 @@
 <main>
-    <h1>Home Page</h1>
-    <p>Welcome to the home page of our application!</p>
+
+  {{!-- ===== Banner: carousel + text on top ===== --}}
+  <section class="banner" aria-label="Welcome">
+
+    <div id="bannerCarousel" class="carousel slide">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="/images/banner-1.jpg" class="d-block w-100 banner-1"
+               alt="Waterfall flowing down a forested mountainside under a crescent moon">
+        </div>
+        <div class="carousel-item">
+          <img src="/images/banner-2.jpg" class="d-block w-100 banner-2" loading="lazy"
+               alt="Calm sea at dusk with an orange glow on the horizon">
+        </div>
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#bannerCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous photo</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#bannerCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next photo</span>
+      </button>
+    </div>
+
+    <div class="banner-text">
+      <h1>Rest where the water meets the night</h1>
+      <p>A calm hotel by the sea, mountains and waterfalls.</p>
+      <a class="btn btn-accent" href="/shop">Explore our rooms</a>
+      <a class="btn btn-outline-light" href="#booking">Start your booking</a>
+    </div>
+
+  </section>
+
+  {{!-- ===== Booking form ===== --}}
+  <section id="booking" class="booking" aria-labelledby="booking-title">
+    <h2 id="booking-title">Start your booking</h2>
+
+    <form action="/shop" method="get" class="row g-3 align-items-end">
+      <div class="col-12 col-lg-3">
+        <label for="check-in" class="form-label">Check-in</label>
+        <input type="date" id="check-in" name="checkIn" class="form-control" required>
+      </div>
+      <div class="col-12 col-lg-3">
+        <label for="check-out" class="form-label">Check-out</label>
+        <input type="date" id="check-out" name="checkOut" class="form-control" required>
+      </div>
+      <div class="col-12 col-lg-3">
+        <label for="room" class="form-label">Room</label>
+        <select id="room" name="room" class="form-select">
+          <option value="">Any room</option>
+          {{#each products}}
+            <option value="{{id}}">{{name}}</option>
+          {{/each}}
+        </select>
+      </div>
+      <div class="col-12 col-lg-3">
+        <button type="submit" class="btn btn-primary w-100">Check availability</button>
+      </div>
+    </form>
+  </section>
+
 </main>

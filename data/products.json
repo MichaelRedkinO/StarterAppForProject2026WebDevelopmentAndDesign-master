@@ -6,7 +6,8 @@
     "guests": 1,
     "description": "A quiet room high above the city, with a comfortable bed facing a wide window. Ideal for solo travellers.",
     "price": 89,
-    "image": "/images/rooms/room-1.jpg",
+    "image": "/images/rooms/room-1-800.jpg",
+    "imageSmall": "/images/rooms/room-1-400.jpg",
     "alt": "Bed facing a large window with a view of a city skyline and mountain at sunset"
   },
   {
@@ -16,7 +17,8 @@
     "guests": 2,
     "description": "A bright, calm room with a king-size bed and three windows looking out over the mountains.",
     "price": 119,
-    "image": "/images/rooms/room-2.jpg",
+    "image": "/images/rooms/room-2-800.jpg",
+    "imageSmall": "/images/rooms/room-2-400.jpg",
     "alt": "Bright bedroom with three windows looking out on snow-covered mountains and a frozen lake"
   },
   {
@@ -26,7 +28,8 @@
     "guests": 2,
     "description": "A cosy room under the roof with two single beds and a writing desk. Perfect for friends travelling together.",
     "price": 109,
-    "image": "/images/rooms/room-3.jpg",
+    "image": "/images/rooms/room-3-800.jpg",
+    "imageSmall": "/images/rooms/room-3-400.jpg",
     "alt": "Attic room with two single iron beds and a wooden writing desk under a small window"
   },
   {
@@ -36,7 +39,8 @@
     "guests": 2,
     "description": "Wake up to the sound of the waves. A large window frames the palm trees and the ocean.",
     "price": 169,
-    "image": "/images/rooms/room-4.jpg",
+    "image": "/images/rooms/room-4-800.jpg",
+    "imageSmall": "/images/rooms/room-4-400.jpg",
     "alt": "Bedroom window looking out over palm trees and the ocean at sunrise"
   },
   {
@@ -46,7 +50,8 @@
     "guests": 4,
     "description": "Two large beds and glass doors that open straight onto the garden. Plenty of space for the whole family.",
     "price": 179,
-    "image": "/images/rooms/room-5.jpg",
+    "image": "/images/rooms/room-5-800.jpg",
+    "imageSmall": "/images/rooms/room-5-400.jpg",
     "alt": "Bright room with two beds and tall glass doors opening onto a green garden"
   },
   {
@@ -56,7 +61,8 @@
     "guests": 2,
     "description": "Our finest room: an open-plan suite with a wooden platform bed, a lounge with sofas, a glass rain shower and floor-to-ceiling windows.",
     "price": 249,
-    "image": "/images/rooms/room-6.jpg",
+    "image": "/images/rooms/room-6-800.jpg",
+    "imageSmall": "/images/rooms/room-6-400.jpg",
     "alt": "Open-plan suite with a wooden platform bed, lounge sofas, a glass shower and desert views"
   }
 ]
