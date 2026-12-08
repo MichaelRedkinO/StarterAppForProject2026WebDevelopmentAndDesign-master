@@ -8,6 +8,7 @@
     "price": 89,
     "image": "/images/rooms/room-1-800.jpg",
     "imageSmall": "/images/rooms/room-1-400.jpg",
+    "imageWebp": "/images/rooms/room-1-800.webp",
     "alt": "Bed facing a large window with a view of a city skyline and mountain at sunset"
   },
   {
@@ -19,6 +20,7 @@
     "price": 119,
     "image": "/images/rooms/room-2-800.jpg",
     "imageSmall": "/images/rooms/room-2-400.jpg",
+    "imageWebp": "/images/rooms/room-2-800.webp",
     "alt": "Bright bedroom with three windows looking out on snow-covered mountains and a frozen lake"
   },
   {
@@ -30,6 +32,7 @@
     "price": 109,
     "image": "/images/rooms/room-3-800.jpg",
     "imageSmall": "/images/rooms/room-3-400.jpg",
+    "imageWebp": "/images/rooms/room-3-800.webp",
     "alt": "Attic room with two single iron beds and a wooden writing desk under a small window"
   },
   {
@@ -41,6 +44,7 @@
     "price": 169,
     "image": "/images/rooms/room-4-800.jpg",
     "imageSmall": "/images/rooms/room-4-400.jpg",
+    "imageWebp": "/images/rooms/room-4-800.webp",
     "alt": "Bedroom window looking out over palm trees and the ocean at sunrise"
   },
   {
@@ -52,6 +56,7 @@
     "price": 179,
     "image": "/images/rooms/room-5-800.jpg",
     "imageSmall": "/images/rooms/room-5-400.jpg",
+    "imageWebp": "/images/rooms/room-5-800.webp",
     "alt": "Bright room with two beds and tall glass doors opening onto a green garden"
   },
   {
@@ -63,6 +68,7 @@
     "price": 249,
     "image": "/images/rooms/room-6-800.jpg",
     "imageSmall": "/images/rooms/room-6-400.jpg",
+    "imageWebp": "/images/rooms/room-6-800.webp",
     "alt": "Open-plan suite with a wooden platform bed, lounge sofas, a glass shower and desert views"
   }
 ]
