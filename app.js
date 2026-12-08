@@ -43,30 +43,25 @@ app.use(express.static('public'));
 
 // home page or home route
 app.get('/', (req, res) => {
-
   // set active for navigation
   const state = { home: true };
- const head = { title: 'Home - Week 1' };
-  // pass object to to render in "index"
-  res.render('index', {state, head});
-  // send this to terminal where node app is running
-  console.log('home')
-
+  const head = { title: 'Home' };
+  // pass products too, for the room dropdown in the booking form
+  res.render('index', { state, head, products });
 });
 
 // contact route
 app.get('/contact', (req, res) => {
-    state={contact : true}
-    head={title:"Contact - Week 1"}
-    res.render('contact', { state, head});
-    console.log('contact')
-  });
+  const state = { contact: true };
+  const head = { title: 'Contact' };
+  res.render('contact', { state, head });
+});
 
 
 // shop route - lists every product
 app.get('/shop', (req, res) => {
   const state = { shop: true };
-  const head = { title: 'Shop' };
+  const head = { title: 'Rooms' };
   // pass the whole products array to the "shop" view
   // the view loops over it with {{#each products}}
   res.render('shop', { state, head, products });
@@ -84,8 +79,7 @@ app.get('/product/:id', (req, res) => {
     return res.status(404).render('404', { head });
   }
 
- // const state = { shop: true };
- const state = {}
+   const state = { shop: true };
   const head = { title: product.name };
   res.render('product', { state, head, product });
 });
