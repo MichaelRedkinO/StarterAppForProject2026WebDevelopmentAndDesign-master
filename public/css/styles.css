@@ -296,3 +296,20 @@ a {
   font-weight: normal;
   color: var(--color-muted);
 }
+
+
+
+
+
+
+
+
+/* 10. Room detail page */
+.room-photo {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: var(--shadow-soft);
+}
