@@ -45,9 +45,8 @@ app.use(express.static('public'));
 app.get('/', (req, res) => {
 
   // set active for navigation
-  state={home:true}
-  // set specifics for <head>
-  head={title: "Home - Week 1"}
+  const state = { home: true };
+ const head = { title: 'Home - Week 1' };
   // pass object to to render in "index"
   res.render('index', {state, head});
   // send this to terminal where node app is running
