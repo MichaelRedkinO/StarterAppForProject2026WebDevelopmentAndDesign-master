@@ -1,36 +1,36 @@
-html,
-body {
-    width: 90%;
-    margin: 0 auto;
-    padding: 0px;
+/* ===== Theme: Lalaplalaland ===== */
+
+/* 1. Variables: every colour and font is defined once, here */
+:root {
+  --color-primary: #1E3A5F;   /* deep navy: trust */
+  --color-accent: #D4AF6A;    /* soft brass: hotel warmth */
+  --color-bg: #FAF7F2;        /* warm off-white */
+  --color-text: #2B2B2B;
+  --color-muted: #5C6B7A;
+
+  --font-heading: Georgia, "Times New Roman", serif;
+  --font-body: system-ui, "Segoe UI", Roboto, sans-serif;
+
+  /* tell Bootstrap to use our colours and font */
+  --bs-body-bg: var(--color-bg);
+  --bs-body-color: var(--color-text);
+  --bs-body-font-family: var(--font-body);
 }
 
-nav ul {
-    list-style: none;
-    padding-left: 0;
+/* 2. Base elements */
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  color: var(--color-primary);
 }
 
-nav li {
-    display: inline;
-
+a {
+  color: var(--color-primary);
 }
 
-.active {
-    color: white;
-    background-color: green;
-    padding: 0.5em;
+/* 3. Bootstrap's primary button, recoloured */
+.btn-primary {
+  --bs-btn-bg: var(--color-primary);
+  --bs-btn-border-color: var(--color-primary);
+  --bs-btn-hover-bg: #152A45;
+  --bs-btn-hover-border-color: #152A45;
 }
-
-nav ul li a:hover {
-    color: white;
-    background-color: rgb(100, 0, 27);
-}
-
-p {
-    color: blue;
-}
-
-
-
-
-
