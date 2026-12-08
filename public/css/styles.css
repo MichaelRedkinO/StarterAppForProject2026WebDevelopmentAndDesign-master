@@ -105,3 +105,74 @@ a {
     margin-left: 1rem;
   }
 }
+
+/* 6. Accent (brass) button */
+.btn-accent {
+  --bs-btn-bg: var(--color-accent);
+  --bs-btn-color: var(--color-primary);
+  --bs-btn-border-color: var(--color-accent);
+  --bs-btn-hover-bg: var(--color-accent-light);
+  --bs-btn-hover-color: var(--color-primary);
+  --bs-btn-hover-border-color: var(--color-accent-light);
+}
+
+/* 7. Home banner */
+.banner {
+  position: relative;      /* lets .banner-text sit on top of it */
+  border-radius: 8px;
+  overflow: hidden;        /* cuts the photo corners to the rounded shape */
+}
+
+.banner img {
+  height: 420px;
+  object-fit: cover;       /* fill the box, crop what doesn't fit */
+}
+
+/* choose which part of each tall photo stays visible */
+.banner-1 {
+  object-position: center 70%;   /* the waterfall */
+}
+
+.banner-2 {
+  object-position: center 40%;   /* the horizon */
+}
+
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);   /* exact centre */
+  width: 80%;
+  max-width: 600px;
+  padding: 1.5rem;
+  text-align: center;
+  color: #fff;
+  background-color: var(--color-overlay);
+  border-radius: 8px;
+}
+
+.banner-text h1 {
+  color: var(--color-accent);
+  font-size: 1.75rem;
+}
+
+/* 8. Booking form */
+.booking {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background-color: #fff;
+  border-top: 4px solid var(--color-accent);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* bigger banner and heading on desktop */
+@media (min-width: 992px) {
+  .banner img {
+    height: 520px;
+  }
+
+  .banner-text h1 {
+    font-size: 2.5rem;
+  }
+}
