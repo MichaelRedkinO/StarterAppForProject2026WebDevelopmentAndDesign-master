@@ -12,6 +12,8 @@
   --color-accent-light: #E2C48D;   /* lighter brass for hover */
   --color-overlay: rgba(30, 58, 95, 0.8);  /* navy, 80% see-through: text box on photos */
 
+  --shadow-soft: 0 2px 8px rgba(0, 0, 0, 0.08);
+
   --font-heading: Georgia, "Times New Roman", serif;
   --font-body: system-ui, "Segoe UI", Roboto, sans-serif;
 
@@ -163,7 +165,7 @@ a {
   background-color: #fff;
   border-top: 4px solid var(--color-accent);
   border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  box-shadow: var(--shadow-soft);
 }
 
 /* bigger banner and heading on desktop */
@@ -252,4 +254,45 @@ a {
   .banner-text h1 {
     font-size: 2.5rem;
   }
+}
+
+/* 9. Room cards (Rooms page) */
+.room-card {
+  border: none;
+  box-shadow: var(--shadow-soft);
+  overflow: hidden;
+}
+
+.room-card img {
+  aspect-ratio: 4 / 3;     /* every photo the same shape */
+  object-fit: cover;       /* crop instead of stretching */
+}
+
+.room-card .card-title a {
+  text-decoration: none;
+}
+
+.room-card .card-title a:hover,
+.room-card .card-title a:focus {
+  text-decoration: underline;
+}
+
+.room-category {
+  margin-bottom: 0.25rem;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-muted);
+}
+
+.room-price {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: var(--color-primary);
+}
+
+.room-price span {
+  font-size: 0.9rem;
+  font-weight: normal;
+  color: var(--color-muted);
 }
