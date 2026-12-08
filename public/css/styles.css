@@ -2,9 +2,10 @@
 
 /* 1. Variables: every colour and font is defined once, here */
 :root {
-  --color-primary: #1E3A5F;   /* deep navy: trust */
-  --color-accent: #D4AF6A;    /* soft brass: hotel warmth */
-  --color-bg: #FAF7F2;        /* warm off-white */
+  --color-primary: #1E3A5F;       /* deep navy: trust */
+  --color-primary-dark: #152A45;  /* NEW: darker navy for hover/pressed */
+  --color-accent: #D4AF6A;        /* soft brass: hotel warmth */
+  --color-bg: #FAF7F2;            /* warm off-white */
   --color-text: #2B2B2B;
   --color-muted: #5C6B7A;
 
@@ -31,6 +32,73 @@ a {
 .btn-primary {
   --bs-btn-bg: var(--color-primary);
   --bs-btn-border-color: var(--color-primary);
-  --bs-btn-hover-bg: #152A45;
-  --bs-btn-hover-border-color: #152A45;
+  --bs-btn-hover-bg: var(--color-primary-dark);
+  --bs-btn-hover-border-color: var(--color-primary-dark);
+  --bs-btn-active-bg: var(--color-primary-dark);            /* NEW: while pressed */
+  --bs-btn-active-border-color: var(--color-primary-dark);  /* NEW */
+}
+
+/* 4. Navbar */
+.site-nav {
+  background-color: var(--color-primary);
+}
+
+.site-nav .navbar-brand {
+  font-family: var(--font-heading);
+  color: var(--color-accent);
+}
+
+/* current page: brass + underline (not colour alone, for accessibility) */
+.site-nav .nav-link.active {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.4em;
+}
+
+.cart-link {
+  color: #fff;
+  text-decoration: none;
+  padding: 0.5rem;
+}
+
+.cart-count {
+  background-color: var(--color-accent);
+  color: var(--color-primary);
+}
+
+/* 5. Desktop menu: from 992px wide, links in a row, hamburger hidden */
+@media (min-width: 992px) {
+
+  /* keep logo, links and cart on one line */
+  .site-nav {
+    flex-wrap: nowrap;
+  }
+
+  /* always show the links (overrides Bootstrap's hidden "collapse") */
+  .site-nav .navbar-collapse {
+    display: flex !important;
+    flex-basis: auto;
+  }
+
+  /* links side by side instead of stacked */
+  .site-nav .navbar-nav {
+    flex-direction: row;
+  }
+
+  /* space between the links */
+  .site-nav .nav-link {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+
+  /* no hamburger needed on desktop */
+  .site-nav .navbar-toggler {
+    display: none;
+  }
+
+  /* move cart to the far right, after Login */
+  .nav-actions {
+    order: 1;
+    margin-left: 1rem;
+  }
 }
