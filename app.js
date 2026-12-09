@@ -50,6 +50,19 @@ app.get('/', (req, res) => {
   res.render('index', { state, head, products });
 });
 
+
+
+
+// about route
+app.get('/about', (req, res) => {
+  const state = { about: true };
+  const head = { title: 'About Us' };
+  res.render('about', { state, head });
+});
+
+
+
+
 // contact route
 app.get('/contact', (req, res) => {
   const state = { contact: true };
@@ -57,6 +70,13 @@ app.get('/contact', (req, res) => {
   res.render('contact', { state, head });
 });
 
+
+// contact form sent - prototype: nothing is stored or emailed
+app.post('/contact', (req, res) => {
+  const state = { contact: true };
+  const head = { title: 'Message sent' };
+  res.render('contact', { state, head, sent: true });
+});
 
 // shop route - lists every product
 app.get('/shop', (req, res) => {
