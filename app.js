@@ -157,10 +157,24 @@ app.get('/checkout', (req, res) => {
 });
 
 
-// sends the product list as JSON so cart.js can look up
-// names, prices and images for the ids stored in the cart
-// e.g. GET /api/products returns the whole products array
-// this is not rendered instead it returns data to the browser in JSON format
+
+// checkout form sent - prototype: shows a confirmation, nothing is stored
+app.post('/checkout', (req, res) => {
+  const state = { cart: true };
+  const head = { title: 'Booking confirmed' };
+  res.render('confirmation', { state, head, name: req.body.firstName });
+});
+
+
+
+
+
+
+
+
+
+
+
 app.get('/api/products', (req, res) => {
   res.json(products);
 });

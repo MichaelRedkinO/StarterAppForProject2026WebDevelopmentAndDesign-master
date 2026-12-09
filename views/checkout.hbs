@@ -1,4 +1,67 @@
 <main>
-<h1>Checkout</h1>
-<p>Checkout Form </p>
+  <h1>Checkout</h1>
+  <p class="lead">Almost done. Tell us who is staying and we will hold your rooms.</p>
+
+  <div class="row g-4">
+    <div class="col-12 col-lg-4 order-lg-last">
+      <aside class="panel" aria-labelledby="summary-title">
+        <h2 id="summary-title" class="h4">Your stay</h2>
+        <div id="checkout-summary"></div>
+        <a href="/cart">Change your cart</a>
+      </aside>
+    </div>
+
+    <div class="col-12 col-lg-8">
+      <section class="panel" aria-labelledby="guest-title">
+        <h2 id="guest-title" class="h4">Guest details</h2>
+        <form action="/checkout" method="post" class="row g-3">
+          <div class="col-12 col-md-6">
+            <label for="first-name" class="form-label">First name</label>
+            <input type="text" id="first-name" name="firstName" class="form-control"
+                   autocomplete="given-name" required>
+          </div>
+          <div class="col-12 col-md-6">
+            <label for="last-name" class="form-label">Last name</label>
+            <input type="text" id="last-name" name="lastName" class="form-control"
+                   autocomplete="family-name" required>
+          </div>
+          <div class="col-12 col-md-6">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" id="email" name="email" class="form-control"
+                   autocomplete="email" required>
+          </div>
+          <div class="col-12 col-md-6">
+            <label for="phone" class="form-label">Phone</label>
+            <input type="tel" id="phone" name="phone" class="form-control"
+                   autocomplete="tel" required>
+          </div>
+          <div class="col-12 col-md-6">
+            <label for="check-in" class="form-label">Check-in date</label>
+            <input type="date" id="check-in" name="checkIn" class="form-control" required>
+          </div>
+          <div class="col-12 col-md-6">
+            <label for="arrival" class="form-label">Arrival time</label>
+            <select id="arrival" name="arrival" class="form-select">
+              <option>Before 15:00</option>
+              <option>15:00 – 18:00</option>
+              <option>After 18:00</option>
+            </select>
+          </div>
+          <div class="col-12">
+            <label for="requests" class="form-label">Special requests (optional)</label>
+            <textarea id="requests" name="requests" class="form-control" rows="3"></textarea>
+          </div>
+          <div class="col-12">
+            <p class="payment-note mb-0">
+              <strong>Payment:</strong> you pay at the hotel when you arrive.
+              We never ask for card details online.
+            </p>
+          </div>
+          <div class="col-12">
+            <button type="submit" class="btn btn-primary btn-lg w-100">Confirm booking</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </div>
 </main>

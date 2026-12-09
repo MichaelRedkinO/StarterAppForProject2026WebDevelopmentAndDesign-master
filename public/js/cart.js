@@ -5,46 +5,78 @@
 // Only ids and quantities are stored. Names, prices and images are looked
 // up from /api/products, so they always match products.json.
 //
-// You do NOT need to change this file to style your cart.
+//
 // To change how a cart row looks, edit cartItemHTML() and cartSummaryHTML()
-// below, or just style the class names they use in your CSS.
+// below, or just style the class names they use in CSS.
 
 const CART_KEY = 'cart';
 
-// ---------- HTML templates: change these to restyle the cart page ----------
+
+
+
+
+
+
 
 // HTML for one row in the cart. "product" comes from products.json.
 function cartItemHTML(product, qty) {
   return `
     <li class="cart-item">
-      <img src="${product.image}" alt="" width="80" height="80">
-      <div class="cart-item-details">
+      <img src="${product.imageSmall}" alt="" width="120" height="90">
+      <div>
         <a href="/product/${product.id}">${product.name}</a>
-        <p class="price">${euro(product.price)} each</p>
+        <p>${euro(product.price)} per night</p>
       </div>
-      <label for="qty-${product.id}">Quantity</label>
-      <input type="number" id="qty-${product.id}" min="1" max="99"
-             value="${qty}" data-qty="${product.id}">
+      <div class="cart-item-qty">
+        <label for="qty-${product.id}" class="form-label">Nights</label>
+        <input type="number" id="qty-${product.id}" min="1" max="99" class="form-control"
+               value="${qty}" data-qty="${product.id}">
+      </div>
       <p class="line-total">${euro(product.price * qty)}</p>
-      <button type="button" data-remove="${product.id}">
+      <button type="button" class="btn btn-outline-danger btn-sm" data-remove="${product.id}">
         Remove <span class="visually-hidden">${product.name}</span>
       </button>
     </li>`;
 }
 
+
+
+
+
+
+
+
+
+
 // HTML for the total at the bottom of the cart
 function cartSummaryHTML(total) {
   return `
-    <div class="cart-summary">
-      <p>Total: <strong>${euro(total)}</strong></p>
-      <a href="/checkout" class="checkout-link">Go to checkout</a>
+    <div class="cart-summary panel">
+      <p class="mb-0">Total: <strong>${euro(total)}</strong></p>
+      <a href="/checkout" class="btn btn-primary btn-lg">Go to checkout</a>
     </div>`;
 }
 
 // HTML shown when the cart has nothing in it
 function emptyCartHTML() {
-  return `<p>Your cart is empty. <a href="/shop">Visit the shop</a></p>`;
+  return `<p>Your cart is empty. <a href="/shop">Browse our rooms</a></p>`;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 // ---------- reading and saving the cart ----------
 
@@ -142,6 +174,41 @@ async function renderCart() {
 
   container.innerHTML = `<ul class="cart-list">${rows}</ul>` + cartSummaryHTML(total);
 }
+
+// build the short "Your stay" summary on the checkout page
+async function renderCheckoutSummary() {
+  const container = document.getElementById('checkout-summary');
+  const cart = getCart();
+
+  if (cart.length === 0) {
+    container.innerHTML = emptyCartHTML();
+    return;
+  }
+
+  const response = await fetch('/api/products');
+  const products = await response.json();
+
+  let rows = '';
+  let total = 0;
+  cart.forEach((item) => {
+    const product = products.find((p) => p.id === item.id);
+    if (product) {
+      rows += `<li class="d-flex justify-content-between">
+                 <span>${product.name} × ${item.qty} nights</span>
+                 <span>${euro(product.price * item.qty)}</span>
+               </li>`;
+      total += product.price * item.qty;
+    }
+  });
+
+  container.innerHTML = `<ul class="list-unstyled">${rows}</ul>
+                         <p class="fw-bold">Total: ${euro(total)}</p>`;
+}
+
+
+
+
+
 
 // ---------- listening for clicks and changes ----------
 
