@@ -1,7 +1,59 @@
 <main>
-    <h1>Contact</h1>
-    <p>This is content on the contact page. 
-        This will be replaced with your own content when you create your contact page.
+  <h1>Contact us</h1>
+  <p class="lead">Questions about a room or a booking? We usually reply within one day.</p>
 
+  {{#if sent}}
+    <div class="alert alert-success" role="status">
+      Thank you, your message has been sent. (This is a prototype, so nothing is actually sent.)
+    </div>
+  {{/if}}
+
+  <div class="row g-4">
+    <div class="col-12 col-lg-4">
+      <section class="panel h-100" aria-labelledby="details-title">
+        <h2 id="details-title" class="h4">Find us</h2>
+        <address>
+          Lalaplalaland Hotel<br>
+          1 Shore Road<br>
+          Sligo, Ireland
+        </address>
+        <p>
+          Phone: <a href="tel:+353710000000">+353 71 000 0000</a><br>
+          Email: <a href="mailto:hello@lalaplalaland.example">hello@lalaplalaland.example</a>
         </p>
+        <p class="mb-0">Reception is open 24 hours a day.</p>
+      </section>
+    </div>
+
+    <div class="col-12 col-lg-8">
+      <section class="panel" aria-labelledby="form-title">
+        <h2 id="form-title" class="h4">Send us a message</h2>
+        <form action="/contact" method="post" class="row g-3">
+          <div class="col-12 col-md-6">
+            <label for="name" class="form-label">Your name</label>
+            <input type="text" id="name" name="name" class="form-control" autocomplete="name" required>
+          </div>
+          <div class="col-12 col-md-6">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" id="email" name="email" class="form-control" autocomplete="email" required>
+          </div>
+          <div class="col-12">
+            <label for="subject" class="form-label">Subject</label>
+            <select id="subject" name="subject" class="form-select">
+              <option>Booking question</option>
+              <option>Room question</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="col-12">
+            <label for="message" class="form-label">Message</label>
+            <textarea id="message" name="message" class="form-control" rows="5" required></textarea>
+          </div>
+          <div class="col-12">
+            <button type="submit" class="btn btn-primary">Send message</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </div>
 </main>
