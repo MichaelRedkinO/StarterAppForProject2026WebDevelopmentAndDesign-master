@@ -235,15 +235,24 @@ a {
   font-size: 1.75rem;
 }
 
-/* 8. Booking form */
-.booking {
-  margin-top: 2rem;
+
+
+
+/* 8. White panel looks nice */
+.panel {
   padding: 1.5rem;
   background-color: #fff;
   border-top: 4px solid var(--color-accent);
   border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  box-shadow: var(--shadow-soft);
 }
+
+.booking {
+  margin-top: 2rem;
+}
+
+
+
 
 /* bigger banner and heading on desktop */
 @media (min-width: 992px) {
