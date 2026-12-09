@@ -40,6 +40,8 @@ app.set('views',  'views');
 // where to find static files - css, images, js
 
 app.use(express.static('public'));
+// read form data sent with method="post"  I WILL BE USING THIS FOR LOGIN FOR NOW
+app.use(express.urlencoded({ extended: false }));
 
 // home page or home route
 app.get('/', (req, res) => {
