@@ -14,7 +14,7 @@
 
 
 
-  
+
 
   --shadow-soft: 0 2px 8px rgba(0, 0, 0, 0.08);
 
@@ -134,14 +134,8 @@ a {
   object-fit: cover;       /* fill the box, crop what doesn't fit */
 }
 
-/* choose which part of each tall photo stays visible */
-.banner-1 {
-  object-position: center 70%;   /* the waterfall */
-}
 
-.banner-2 {
-  object-position: center 40%;   /* the horizon */
-}
+
 
 .banner-text {
   position: absolute;
