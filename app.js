@@ -80,6 +80,41 @@ app.post('/contact', (req, res) => {
   res.render('contact', { state, head, sent: true });
 });
 
+
+// login page
+app.get('/login', (req, res) => {
+  const state = { login: true };
+  const head = { title: 'Log in' };
+  res.render('login', { state, head });
+});
+
+// login form sent - prototype: one demo account, no real sessions
+app.post('/login', (req, res) => {
+  const state = { login: true };
+  const head = { title: 'Log in' };
+  const ok = req.body.email === 'guest@lalaplalaland.example'
+          && req.body.password === 'Guest123';
+  res.render('login', { state, head, ok, failed: !ok, email: req.body.email });
+});
+
+// register page
+app.get('/register', (req, res) => {
+  const state = { login: true };
+  const head = { title: 'Create an account' };
+  res.render('register', { state, head });
+});
+
+// register form sent - prototype: nothing is stored
+app.post('/register', (req, res) => {
+  const state = { login: true };
+  const head = { title: 'Account created' };
+  res.render('register', { state, head, sent: true });
+});
+
+
+
+
+
 // shop route - lists every product
 app.get('/shop', (req, res) => {
   const state = { shop: true };
