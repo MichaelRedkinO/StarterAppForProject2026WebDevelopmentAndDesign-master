@@ -259,3 +259,8 @@ updateCartCount();
 if (document.getElementById('cart-items')) {
   renderCart();
 }
+
+// after a booking is confirmed, empty the cart
+if (document.querySelector('[data-clear-cart]')) {
+  clearCart();
+}
