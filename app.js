@@ -47,7 +47,7 @@ app.use(express.urlencoded({ extended: false }));
 app.get('/', (req, res) => {
   // set active for navigation
   const state = { home: true };
-  const head = { title: 'Home' };
+  const head = { title: 'Home', description: 'Lalaplalaland is a calm hotel by the sea, mountains and waterfalls. Browse our rooms and book your stay online.' };
   // pass products too, for the room dropdown in the booking form
   res.render('index', { state, head, products });
 });
@@ -58,7 +58,7 @@ app.get('/', (req, res) => {
 // about route
 app.get('/about', (req, res) => {
   const state = { about: true };
-  const head = { title: 'About Us' };
+  const head = { title: 'About Us', description: 'Learn about Lalaplalaland, a small hotel where every room has a view of the sea, the mountains or a garden.' };
   res.render('about', { state, head });
 });
 
@@ -68,7 +68,7 @@ app.get('/about', (req, res) => {
 // contact route
 app.get('/contact', (req, res) => {
   const state = { contact: true };
-  const head = { title: 'Contact' };
+  const head = { title: 'Contact', description: 'Contact Lalaplalaland hotel by phone, email or our contact form. Reception is open 24 hours a day.' };
   res.render('contact', { state, head });
 });
 
@@ -76,7 +76,7 @@ app.get('/contact', (req, res) => {
 // contact form sent - prototype: nothing is stored or emailed
 app.post('/contact', (req, res) => {
   const state = { contact: true };
-  const head = { title: 'Message sent' };
+  const head = { title: 'Message sent', description: 'Thank you for contacting Lalaplalaland hotel.' };
   res.render('contact', { state, head, sent: true });
 });
 
@@ -84,14 +84,14 @@ app.post('/contact', (req, res) => {
 // login page
 app.get('/login', (req, res) => {
   const state = { login: true };
-  const head = { title: 'Log in' };
+  const head = { title: 'Log in', description: 'Log in to your Lalaplalaland account to manage your hotel bookings.' };
   res.render('login', { state, head });
 });
 
 // login form sent - prototype: one demo account, no real sessions
 app.post('/login', (req, res) => {
   const state = { login: true };
-  const head = { title: 'Log in' };
+  const head = { title: 'Log in', description: 'Log in to your Lalaplalaland account to manage your hotel bookings.' };
   const ok = req.body.email === 'guest@lalaplalaland.example'
           && req.body.password === 'Guest123';
   res.render('login', { state, head, ok, failed: !ok, email: req.body.email });
@@ -100,14 +100,14 @@ app.post('/login', (req, res) => {
 // register page
 app.get('/register', (req, res) => {
   const state = { login: true };
-  const head = { title: 'Create an account' };
+  const head = { title: 'Create an account', description: 'Create a free Lalaplalaland account to book hotel rooms faster.' };
   res.render('register', { state, head });
 });
 
 // register form sent - prototype: nothing is stored
 app.post('/register', (req, res) => {
   const state = { login: true };
-  const head = { title: 'Account created' };
+  const head = { title: 'Account created', description: 'Your Lalaplalaland account has been created.' };
   res.render('register', { state, head, sent: true });
 });
 
@@ -118,7 +118,7 @@ app.post('/register', (req, res) => {
 // shop route - lists every product
 app.get('/shop', (req, res) => {
   const state = { shop: true };
-  const head = { title: 'Rooms' };
+  const head = { title: 'Rooms', description: 'Compare our six hotel rooms with sea, mountain, city and garden views. Prices per night from 89 euro.' };
   // pass the whole products array to the "shop" view
   // the view loops over it with {{#each products}}
   res.render('shop', { state, head, products });
@@ -132,12 +132,12 @@ app.get('/product/:id', (req, res) => {
 
   // no match - send a 404 page instead
   if (!product) {
-    const head = { title: 'Product not found' };
+    const head = { title: 'Product not found', description: 'This page could not be found at Lalaplalaland hotel.' };
     return res.status(404).render('404', { head });
   }
 
    const state = { shop: true };
-  const head = { title: product.name };
+  const head = { title: product.name, description: product.description };
   res.render('product', { state, head, product });
 });
 
@@ -145,14 +145,14 @@ app.get('/product/:id', (req, res) => {
 // public/js/cart.js fills it in from localStorage in the browser
 app.get('/cart', (req, res) => {
   const state = { cart: true };
-  const head = { title: 'Your cart' };
+  const head = { title: 'Your cart', description: 'Review the rooms and number of nights in your Lalaplalaland cart.' };
   res.render('cart', { state, head });
 });
 
 // checkout route - a starting point for your checkout form
 app.get('/checkout', (req, res) => {
   const state = { cart: true };
-  const head = { title: 'Checkout' };
+  const head = { title: 'Checkout', description: 'Confirm your Lalaplalaland hotel booking. You pay at the hotel, no card details are needed online.' };
   res.render('checkout', { state, head });
 });
 
@@ -161,7 +161,7 @@ app.get('/checkout', (req, res) => {
 // checkout form sent - prototype: shows a confirmation, nothing is stored
 app.post('/checkout', (req, res) => {
   const state = { cart: true };
-  const head = { title: 'Booking confirmed' };
+  const head = { title: 'Booking confirmed', description: 'Your Lalaplalaland booking request has been received.' };
   res.render('confirmation', { state, head, name: req.body.firstName });
 });
 

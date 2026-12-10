@@ -131,6 +131,7 @@ a {
 }
 
 .room-card img {
+  height: auto;            /* let aspect-ratio decide the height */
   aspect-ratio: 4 / 3;     /* every photo the same shape */
   object-fit: cover;       /* crop instead of stretching */
 }
