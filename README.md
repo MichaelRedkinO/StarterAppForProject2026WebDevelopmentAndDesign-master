@@ -38,12 +38,6 @@ There is one demo account for testing the login form:
 | Cart | `/cart` |
 | Checkout | `/checkout` |
 
-## Notes
 
-- This is a prototype: no bookings, messages or accounts are stored, and no payment card details are asked for (guests pay at the hotel).
-- The cart is saved in the browser's localStorage by `public/js/cart.js`, so it survives a page reload.
-- The site loads the minified files `public/css/styles.min.css` and `public/js/cart.min.js`. After editing `styles.css` or `cart.js`, create the minified copies again.
-- Rooms are stored in `data/products.json`; images are in `public/images/`.
-- Photos are from Unsplash (Unsplash Licence): Vincent Yap, Clay Banks, Colton Jones, Tran Vinh, Roberto Nickson, Thomas Despeyroux and Jörg Angeli.
 
 Mykhailo Redkin – S00286090
